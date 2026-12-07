@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คลังผลงาน</title>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="aurora"></div>
+<canvas id="stars"></canvas>
+<main>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="grid" id="grid"></div>
+</main>
+<div class="dock" id="dock" hidden>
+  <button type="button" class="btn main" id="editBtn">✏️ โหมดแก้ไข</button>
+  <button type="button" class="btn" id="addFolder" data-edit hidden>＋ โฟลเดอร์</button>
+  <button type="button" class="btn" id="settings" data-edit hidden>🎨 ปรับแต่ง</button>
+  <button type="button" class="btn" id="export" data-edit hidden>⬇️ ดาวน์โหลด data.js</button>
+</div>
+
+<dialog id="folderBox"><header><h2 id="folderTitle"></h2><button type="button" class="btn main" id="addItem" data-edit hidden>＋ ผลงาน</button><button type="button" class="btn" data-close>✕</button></header><div class="body"><div class="list" id="list"></div></div></dialog>
+<dialog id="fileBox"><header><h2 id="fileTitle"></h2><button type="button" class="btn" data-close>✕ ปิด</button></header><div class="body" id="viewer"></div></dialog>
+<dialog id="formBox"><header><h2 id="formTitle"></h2><button type="button" class="btn" data-close>✕</button></header><div class="body"><form id="form"></form></div></dialog>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
